@@ -23,7 +23,7 @@ colors:
 subsampling:
   washington: washington/subsampling.yaml
 
-strain_id_field: "accession"
+id_field: "accession"
 
 # Subsampling - this is set up to make it easy to do more restrictive subsampling, but the current geography filter limits are > # of available seqs
 subsample:
